@@ -1,0 +1,1123 @@
+/* ============================================================
+   PDF CHECKER PAGE
+============================================================ */
+
+.pdf-checker-page {
+    min-height: 100vh;
+
+    padding:
+        60px 24px 100px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f8fafc 0%,
+            #eef4ff 100%
+        );
+}
+
+
+/* ============================================================
+   HERO
+============================================================ */
+
+.pdf-hero {
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    text-align: center;
+
+    padding-bottom: 45px;
+}
+
+
+.pdf-badge {
+    display: inline-block;
+
+    padding:
+        7px 13px;
+
+    border-radius: 999px;
+
+    background: #eff6ff;
+
+    border: 1px solid #dbeafe;
+
+    color: #2563eb;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+
+.pdf-hero h1 {
+    margin-top: 18px;
+
+    font-size:
+        clamp(34px, 5vw, 55px);
+
+    line-height: 1.08;
+
+    letter-spacing: -2px;
+
+    color: #0f172a;
+}
+
+
+.pdf-hero h1 span {
+    display: block;
+
+    color: #2563eb;
+}
+
+
+.pdf-hero p {
+    max-width: 680px;
+
+    margin: 18px auto 0;
+
+    color: #64748b;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+}
+
+
+/* ============================================================
+   COMPARISON
+============================================================ */
+
+.pdf-comparison {
+    max-width: 1450px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        55px
+        minmax(0, 1fr);
+
+    gap: 18px;
+
+    align-items: stretch;
+}
+
+
+/* ============================================================
+   PDF PANEL
+============================================================ */
+
+.pdf-panel {
+    min-width: 0;
+
+    background: white;
+
+    border:
+        1px solid #e2e8f0;
+
+    border-radius: 18px;
+
+    padding: 20px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(15, 23, 42, .07);
+}
+
+
+.pdf-panel-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 18px;
+}
+
+
+.pdf-panel-header > div:first-child span {
+    color: #2563eb;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.3px;
+}
+
+
+.pdf-panel-header h2 {
+    margin-top: 5px;
+
+    font-size: 20px;
+
+    color: #0f172a;
+}
+
+
+.pdf-letter {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-weight: 900;
+}
+
+
+/* ============================================================
+   DROP ZONE
+============================================================ */
+
+.pdf-drop-zone {
+    min-height: 190px;
+
+    border:
+        2px dashed #cbd5e1;
+
+    border-radius: 14px;
+
+    background: #f8fafc;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 25px;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+
+.pdf-drop-zone:hover,
+.pdf-drop-zone.dragging {
+    border-color: #2563eb;
+
+    background: #eff6ff;
+}
+
+
+.pdf-upload-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: #dbeafe;
+
+    color: #2563eb;
+
+    font-size: 26px;
+
+    font-weight: 800;
+
+    margin-bottom: 12px;
+}
+
+
+.pdf-drop-zone h3 {
+    margin: 0;
+
+    font-size: 16px;
+
+    color: #0f172a;
+}
+
+
+.pdf-drop-zone p {
+    margin-top: 6px;
+
+    color: #64748b;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+.pdf-drop-zone small {
+    margin-top: 10px;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+}
+
+
+/* ============================================================
+   FILE
+============================================================ */
+
+.pdf-file {
+    min-height: 78px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 12px;
+
+    border:
+        1px solid #dbeafe;
+
+    border-radius: 13px;
+
+    background: #f8fbff;
+}
+
+
+.pdf-file-icon {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #fee2e2;
+
+    color: #dc2626;
+
+    font-size: 11px;
+
+    font-weight: 900;
+}
+
+
+.pdf-file-info {
+    min-width: 0;
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.pdf-file-info strong {
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+    color: #1e293b;
+
+    font-size: 13px;
+}
+
+
+.pdf-file-info span {
+    color: #64748b;
+
+    font-size: 11px;
+}
+
+
+.pdf-remove {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #f1f5f9;
+
+    color: #64748b;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+
+.pdf-remove:hover {
+    background: #fee2e2;
+
+    color: #dc2626;
+}
+
+
+/* ============================================================
+   PDF PREVIEW
+============================================================ */
+
+.pdf-preview {
+    height: 500px;
+
+    margin-top: 18px;
+
+    overflow: hidden;
+
+    border:
+        1px solid #e2e8f0;
+
+    border-radius: 13px;
+
+    background: #e2e8f0;
+}
+
+
+.pdf-preview iframe {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    border: none;
+
+    background: white;
+}
+
+
+.pdf-preview-empty {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #94a3b8;
+}
+
+
+.pdf-preview-empty div {
+    font-size: 50px;
+
+    font-weight: 900;
+
+    opacity: .15;
+}
+
+
+.pdf-preview-empty p {
+    margin-top: 5px;
+
+    font-size: 12px;
+}
+
+
+/* ============================================================
+   VS
+============================================================ */
+
+.pdf-vs {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+
+.pdf-vs span {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #0f172a;
+
+    color: white;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    box-shadow:
+        0 8px 20px
+        rgba(15, 23, 42, .2);
+}
+
+
+/* ============================================================
+   SCAN BUTTONS
+============================================================ */
+
+.pdf-scan-controls {
+    text-align: center;
+
+    padding: 30px 20px;
+}
+
+
+.pdf-scan-button,
+.pdf-clear-button {
+    border: none;
+
+    border-radius: 11px;
+
+    padding:
+        13px 22px;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+
+.pdf-scan-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #4f46e5
+        );
+
+    color: white;
+
+    box-shadow:
+        0 8px 20px
+        rgba(37, 99, 235, .23);
+}
+
+
+.pdf-scan-button:hover:not(:disabled) {
+    transform:
+        translateY(-2px);
+}
+
+
+.pdf-scan-button:disabled {
+    opacity: .45;
+
+    cursor: not-allowed;
+
+    box-shadow: none;
+}
+
+
+.pdf-clear-button {
+    margin-left: 8px;
+
+    background: white;
+
+    border:
+        1px solid #e2e8f0;
+
+    color: #475569;
+}
+
+
+.pdf-clear-button:hover {
+    background: #f8fafc;
+}
+
+
+.pdf-scan-controls p {
+    margin-top: 10px;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+}
+
+
+/* ============================================================
+   SPINNER
+============================================================ */
+
+.pdf-spinner {
+    width: 15px;
+    height: 15px;
+
+    border:
+        2px solid
+        rgba(255,255,255,.35);
+
+    border-top-color: white;
+
+    border-radius: 50%;
+
+    animation:
+        pdf-spin .7s linear infinite;
+}
+
+
+@keyframes pdf-spin {
+
+    to {
+        transform:
+            rotate(360deg);
+    }
+
+}
+
+
+/* ============================================================
+   ERROR
+============================================================ */
+
+.pdf-error-box {
+    max-width: 900px;
+
+    margin:
+        0 auto 25px;
+
+    padding: 18px;
+
+    display: flex;
+
+    gap: 13px;
+
+    align-items: flex-start;
+
+    border:
+        1px solid #fecaca;
+
+    border-radius: 13px;
+
+    background: #fff1f2;
+
+    color: #991b1b;
+}
+
+
+.pdf-error-icon {
+    width: 34px;
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #fee2e2;
+
+    font-weight: 900;
+}
+
+
+.pdf-error-box strong {
+    font-size: 14px;
+}
+
+
+.pdf-error-box p {
+    margin-top: 4px;
+
+    color: #7f1d1d;
+
+    font-size: 12px;
+}
+
+
+/* ============================================================
+   RESULTS
+============================================================ */
+
+.pdf-results {
+    max-width: 1450px;
+
+    margin: 10px auto 0;
+
+    padding: 25px;
+
+    background: white;
+
+    border:
+        1px solid #e2e8f0;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(15, 23, 42, .06);
+}
+
+
+.pdf-results-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.pdf-results-header > div:first-child span {
+    color: #2563eb;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.3px;
+}
+
+
+.pdf-results-header h2 {
+    margin-top: 5px;
+
+    color: #0f172a;
+
+    font-size: 24px;
+}
+
+
+.pdf-result-status {
+    padding:
+        8px 12px;
+
+    border-radius: 999px;
+
+    background: #dcfce7;
+
+    color: #15803d;
+
+    font-size: 11px;
+
+    font-weight: 800;
+}
+
+
+/* ============================================================
+   SUMMARY
+============================================================ */
+
+.pdf-summary-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 12px;
+
+    margin-top: 22px;
+}
+
+
+.pdf-result-card {
+    padding: 20px;
+
+    border:
+        1px solid #e2e8f0;
+
+    border-radius: 13px;
+
+    background: #f8fafc;
+}
+
+
+.pdf-result-card strong {
+    display: block;
+
+    font-size: 30px;
+
+    color: #0f172a;
+}
+
+
+.pdf-result-card span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #64748b;
+
+    font-size: 12px;
+}
+
+
+/* ============================================================
+   RESULT SECTION
+============================================================ */
+
+.pdf-result-section {
+    margin-top: 28px;
+
+    border-top:
+        1px solid #e2e8f0;
+
+    padding-top: 22px;
+}
+
+
+.pdf-section-title {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+}
+
+
+.pdf-section-title h3 {
+    font-size: 17px;
+
+    color: #0f172a;
+}
+
+
+.pdf-section-title > span {
+    min-width: 28px;
+    height: 28px;
+
+    padding: 0 8px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background: #eff6ff;
+
+    color: #2563eb;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+/* ============================================================
+   SPELLING
+============================================================ */
+
+.pdf-spelling-grid {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 15px;
+}
+
+
+.spelling-list {
+    border:
+        1px solid #e2e8f0;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+
+.spelling-list-header {
+    padding:
+        12px 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: #f8fafc;
+
+    border-bottom:
+        1px solid #e2e8f0;
+}
+
+
+.spelling-list-header strong {
+    font-size: 13px;
+}
+
+
+.spelling-list-header span {
+    padding:
+        4px 8px;
+
+    border-radius: 6px;
+
+    background: #fee2e2;
+
+    color: #dc2626;
+
+    font-size: 11px;
+
+    font-weight: 800;
+}
+
+
+.spelling-items {
+    max-height: 300px;
+
+    overflow-y: auto;
+}
+
+
+.spelling-item {
+    padding:
+        13px 15px;
+
+    border-bottom:
+        1px solid #f1f5f9;
+}
+
+
+.spelling-item:last-child {
+    border-bottom: none;
+}
+
+
+.spelling-item > div {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+.spelling-item strong {
+    color: #dc2626;
+
+    font-size: 13px;
+}
+
+
+.spelling-item > div span {
+    color: #64748b;
+
+    font-size: 11px;
+}
+
+
+.spelling-item p {
+    margin-top: 4px;
+
+    color: #64748b;
+
+    font-size: 11px;
+}
+
+
+.no-spelling,
+.no-issues {
+    padding: 25px;
+
+    text-align: center;
+
+    color: #15803d;
+
+    background: #f0fdf4;
+
+    font-size: 13px;
+}
+
+
+/* ============================================================
+   ALIGNMENT / FONT ISSUES
+============================================================ */
+
+.issue-list {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 12px;
+
+    max-height: 450px;
+
+    overflow-y: auto;
+}
+
+
+.issue-card {
+    padding: 15px;
+
+    border:
+        1px solid #e2e8f0;
+
+    border-radius: 11px;
+
+    background: #f8fafc;
+}
+
+
+.issue-card strong {
+    display: block;
+
+    color: #0f172a;
+
+    font-size: 13px;
+}
+
+
+.issue-card span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #94a3b8;
+
+    font-size: 10px;
+}
+
+
+.issue-card p {
+    margin-top: 9px;
+
+    color: #64748b;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+}
+
+
+.issue-card small {
+    display: block;
+
+    margin-top: 7px;
+
+    color: #dc2626;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1000px) {
+
+    .pdf-comparison {
+        grid-template-columns: 1fr;
+    }
+
+
+    .pdf-vs {
+        height: 45px;
+    }
+
+
+    .pdf-summary-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .pdf-checker-page {
+        padding:
+            40px 14px 70px;
+    }
+
+
+    .pdf-hero h1 {
+        letter-spacing: -1px;
+    }
+
+
+    .pdf-panel {
+        padding: 14px;
+    }
+
+
+    .pdf-preview {
+        height: 400px;
+    }
+
+
+    .pdf-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .pdf-results {
+        padding: 18px;
+    }
+
+
+    .pdf-results-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .pdf-spelling-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .issue-list {
+        grid-template-columns: 1fr;
+    }
+
+
+    .pdf-scan-button,
+    .pdf-clear-button {
+        width: 100%;
+
+        margin: 4px 0;
+    }
+
+}
