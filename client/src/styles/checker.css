@@ -944,10 +944,18 @@
 
 .popup-body {
 
-    overflow-y: auto;
+    overflow-y:
+        auto;
+
+    overflow-x:
+        hidden;
 
     padding:
         20px;
+
+    min-height:
+        0;
+
 
 }
 
@@ -1008,6 +1016,21 @@
 
     line-height:
         1.6;
+
+    /* Wrap long HTML lines instead of creating X scroll */
+    white-space:
+        pre-wrap;
+
+    overflow-wrap:
+        anywhere;
+
+    word-break:
+        break-word;
+
+    /* Prevent horizontal scrollbar */
+    overflow-x:
+        hidden;
+
 
 }
 

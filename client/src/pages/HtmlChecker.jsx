@@ -265,7 +265,7 @@ export default function HtmlChecker() {
                     </h1>
 
                     <p>
-                        Paste your complete HTML source below and
+                        Paste your complete Inner HTML source below and
                         scan it for spelling mistakes.
                     </p>
 

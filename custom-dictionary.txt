@@ -29,3 +29,227 @@ deadweight
 MaderasBroker
 Tokyo
 September
+charterparty
+charterer
+charterers
+shipowner
+shipowners
+owner
+owners
+vessel
+vessels
+master
+broker
+brokerage
+fixture
+fixtures
+recap
+recaps
+fixture recap
+charter
+chartering
+voyage charter
+time charter
+bareboat charter
+contract of affreightment
+COA
+C/P
+CP
+laytime
+laytimes
+layday
+laydays
+laycan
+laycans
+demurrage
+demurrages
+despatch
+dispatch
+despatch money
+demurrage rate
+detention
+detention time
+time on demurrage
+time bar
+timebar
+NOR
+notice of readiness
+readiness
+tender
+tendered
+tendering
+arrived ship
+reachable on arrival
+always accessible
+berth
+berths
+port
+ports
+anchorage
+anchorages
+wharf
+wharves
+loading
+discharging
+discharge
+loading port
+discharging port
+cargo
+cargoes
+cargo handling
+cargo operations
+cargo quantity
+cargo nomination
+cargo nominations
+parcel
+parcels
+part cargo
+part cargoes
+commingling
+contamination
+sampling
+loading
+discharging
+lightering
+lightered
+lighter
+bunkers
+bunkering
+ballast
+ballasting
+laden
+laden voyage
+ballast voyage
+deadfreight
+freight
+freight rate
+hire
+off-hire
+on-hire
+redelivery
+delivery
+re-delivery
+seaworthy
+seaworthiness
+unseaworthy
+navigable
+navigation
+draught
+draft
+air draft
+deadweight
+DWT
+gross tonnage
+GRT
+berthing
+unberthing
+mooring
+unmooring
+anchored
+anchorage
+terminal
+terminals
+jetty
+jetties
+berth
+berths
+port restrictions
+port nomination
+port nominations
+safe port
+safe berth
+safe port warranty
+thereafter
+thereof
+therein
+therewith
+hereinafter
+hereunder
+hereof
+hereto
+hereby
+whereas
+whereby
+notwithstanding
+whatsoever
+whichever
+thereunder
+therefrom
+thereon
+thereafter
+forthwith
+promptly
+reasonably
+reasonable
+customary
+customarily
+consecutive
+weather permitting
+weather working day
+working day
+unless used
+whether in berth or not
+whether customs cleared or not
+whether free pratique or not
+whether in port or not
+NOR
+ETA
+ETB
+ETD
+RTA
+SOF
+ROB
+DWT
+GRT
+LOA
+B/L
+BL
+C/P
+CP
+COA
+IMO
+ISPS
+MTSA
+MARPOL
+CII
+JIT
+STS
+LOI
+WWD
+WWDSHEX
+SHEX
+SHINC
+FHEX
+FHINC
+WIBON
+WCCON
+WIFPON
+WIPON
+lightering
+lightered
+Teekay
+charterparty
+charterer
+charterers
+shipowner
+shipowners
+laytime
+laydays
+laycan
+demurrage
+despatch
+deadfreight
+seaworthiness
+bunkering
+redelivery
+re-delivery
+off-hire
+on-hire
+BPVOY
+ASBATANKVOY
+GENCON
+SHELLVOY
+BPTIME
+BARECON
+NORGRAIN
+ShipbrokerAffinity-Flaship

@@ -15,7 +15,7 @@ app.use(express.json({limit:"10mb"}));
 
 app.use(express.static("public"));
 
-
+// tr
 
 app.post("/scan", async (req, res) => {
 
@@ -27,8 +27,7 @@ app.post("/scan", async (req, res) => {
             req.body.html || "";
 
 
-        const $ =
-            cheerio.load(html);
+        const $ = cheerio.load(html);
 
 
         $("script").remove();
