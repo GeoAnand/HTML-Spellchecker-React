@@ -10,6 +10,7 @@ import Navbar from "../components/Navbar.jsx";
 import Footer from "../components/Footer.jsx";
 
 import "../styles/pdf-checker.css";
+import { apiUrl, readJson } from "../api.js";
 
 
 // ============================================================
@@ -626,7 +627,7 @@ export default function PdfChecker() {
 
         const response =
             await fetch(
-                "/scan",
+                apiUrl("/scan"),
                 {
 
                     method:
@@ -647,7 +648,7 @@ export default function PdfChecker() {
 
 
         const data =
-            await response.json();
+            await readJson(response);
 
 
         if (!response.ok) {

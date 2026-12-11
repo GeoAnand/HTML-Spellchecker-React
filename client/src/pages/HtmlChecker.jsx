@@ -2,6 +2,7 @@ import React, { useState } from "react";
 
 import Navbar from "../components/Navbar.jsx";
 import Footer from "../components/Footer.jsx";
+import { apiUrl, readJson } from "../api.js";
 
 // ============================================================
 // HELPERS
@@ -76,7 +77,7 @@ export default function HtmlChecker() {
 
         try {
 
-            const response = await fetch("/scan", {
+            const response = await fetch(apiUrl("/scan"), {
 
                 method: "POST",
 
@@ -90,7 +91,7 @@ export default function HtmlChecker() {
 
             });
 
-            const data = await response.json();
+            const data = await readJson(response);
 
             // ================================================
             // SERVER ERROR
@@ -201,7 +202,7 @@ export default function HtmlChecker() {
 
     async function ignoreWord(word) {
 
-        await fetch("/dictionary/ignore", {
+        await fetch(apiUrl("/dictionary/ignore"), {
 
             method: "POST",
 
@@ -223,7 +224,7 @@ export default function HtmlChecker() {
 
     async function addDictionary(word) {
 
-        await fetch("/dictionary/add", {
+        await fetch(apiUrl("/dictionary/add"), {
 
             method: "POST",
 

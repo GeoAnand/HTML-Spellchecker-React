@@ -5,6 +5,7 @@ import Navbar from "../components/Navbar.jsx";
 import Footer from "../components/Footer.jsx";
 
 import "../styles/digitizer.css";
+import { apiUrl, readJson } from "../api.js";
 
 // ============================================================
 // PDF.JS WORKER
@@ -372,7 +373,7 @@ export default function Digitizer() {
                     .join("") +
                 "</tbody></table>";
 
-            const response = await fetch("/scan", {
+            const response = await fetch(apiUrl("/scan"), {
 
                 method: "POST",
 
@@ -386,7 +387,7 @@ export default function Digitizer() {
 
             });
 
-            const data = await response.json();
+            const data = await readJson(response);
 
             if (!response.ok) {
 
@@ -431,7 +432,7 @@ export default function Digitizer() {
 
     async function ignoreWord(word) {
 
-        await fetch("/dictionary/ignore", {
+        await fetch(apiUrl("/dictionary/ignore"), {
 
             method: "POST",
 
@@ -449,7 +450,7 @@ export default function Digitizer() {
 
     async function addDictionary(word) {
 
-        await fetch("/dictionary/add", {
+        await fetch(apiUrl("/dictionary/add"), {
 
             method: "POST",
 

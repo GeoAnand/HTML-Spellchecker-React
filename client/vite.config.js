@@ -1,6 +1,12 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
+// Backend for local dev. Defaults to the hosted Render API; set
+// API_PROXY_TARGET=http://localhost:3000 to use a local server.js instead.
+const API_TARGET =
+    process.env.API_PROXY_TARGET || "https://spellchecker-pro.onrender.com";
+const proxyOptions = { target: API_TARGET, changeOrigin: true };
+
 // https://vitejs.dev/config/
 export default defineConfig({
     plugins: [react()],
@@ -8,13 +14,11 @@ export default defineConfig({
     server: {
         port: 5173,
 
-        // Proxy API calls to the existing Express backend
-        // (server.js) so fetch("/scan") etc. keep working
-        // exactly like they did in the original static site.
+        // Proxy API calls to the Express backend (see API_TARGET).
         proxy: {
-            "/scan": "http://localhost:3000",
-            "/scan-pdf-text": "http://localhost:3000",
-            "/dictionary": "http://localhost:3000"
+            "/scan": proxyOptions,
+            "/scan-pdf-text": proxyOptions,
+            "/dictionary": proxyOptions
         }
     },
 
