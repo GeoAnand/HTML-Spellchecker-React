@@ -1,0 +1,4 @@
+[build]
+  # Install client dependencies fresh so Linux gets correct binaries and permissions.
+  command = "npm ci --include=dev && npm run build"
+  publish = "dist"
