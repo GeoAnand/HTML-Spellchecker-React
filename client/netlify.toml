@@ -2,3 +2,28 @@
   # Install client dependencies fresh so Linux gets correct binaries and permissions.
   command = "npm ci --include=dev && npm run build"
   publish = "dist"
+
+# Forward API calls to the Express backend hosted on Render.
+[[redirects]]
+  from = "/scan"
+  to = "https://spellchecker-pro.onrender.com/scan"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/scan-pdf-text"
+  to = "https://spellchecker-pro.onrender.com/scan-pdf-text"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/dictionary/*"
+  to = "https://spellchecker-pro.onrender.com/dictionary/:splat"
+  status = 200
+  force = true
+
+# Single-page app fallback so React Router routes work on refresh.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
